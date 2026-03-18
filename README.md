@@ -1,4 +1,4 @@
-# ₹ Finance Tracker
+# Finance Tracker
 
 A full-stack personal finance tracking web app built with Flask, SQLite, and React — featuring auto-categorization, data visualization, and Excel export.
 
