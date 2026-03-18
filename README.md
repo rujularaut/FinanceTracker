@@ -2,7 +2,8 @@
 
 A full-stack personal finance tracking web app built with Flask, SQLite, and React — featuring auto-categorization, data visualization, and Excel export.
 
-![Finance Tracker Dashboard](screenshot.png)
+![Finance Tracker Dashboard - Dark Mode](screenshot1.png)
+![Finance Tracker Dashboard - Light Mode](screenshot2.png)
 
 ## Features
 
